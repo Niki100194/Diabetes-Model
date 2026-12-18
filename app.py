@@ -13,7 +13,7 @@ st.title("Diabetes Prediction")
 
 st.write("please Enter the Following Information:")
 
-st.sidebar.header("Input Features")
+st.sidebar.header("Input Features(add your data)")
 
 PG = st.sidebar.number_input('Pregnancies',min_value= 0, max_value=20, value= 3)
 GL = st.sidebar.number_input('Glucose',min_value= 0, max_value=200, value= 120)
