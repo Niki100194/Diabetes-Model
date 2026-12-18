@@ -13,7 +13,7 @@ st.title("Diabetes Prediction")
 
 st.write("please Enter the Following Information:")
 
-st.sidebar.header("Input Features(add your data)")
+st.sidebar.header("Input Features")
 
 PG = st.sidebar.number_input('Pregnancies',min_value= 0, max_value=20, value= 3)
 GL = st.sidebar.number_input('Glucose',min_value= 0, max_value=200, value= 120)
@@ -38,10 +38,10 @@ input_data = pd.DataFrame({
 
 # make prediction using the trained model
 
-predict = best_model.predict(input_data)
+prediction = best_model.predict(input_data)
 
-if st.button("Predict"):
-    if predict[0] == 1:
+if st.button("Prediction"):
+    if prediction[0] == 1:
         st.error("The patient is likely to have diabetes.")
     else:
         st.error("The patient is unlikely to have diabetes.")
