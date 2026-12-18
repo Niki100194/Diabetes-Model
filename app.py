@@ -38,10 +38,10 @@ input_data = pd.DataFrame({
 
 # make prediction using the trained model
 
-prediction = best_model.predict(input_data)
+predict = best_model.predict(input_data)
 
-if st.button("Prediction"):
-    if prediction[0] == 1:
+if st.button("Predict"):
+    if predict[0] == 1:
         st.error("The patient is likely to have diabetes.")
     else:
         st.error("The patient is unlikely to have diabetes.")
